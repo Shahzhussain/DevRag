@@ -1,0 +1,6 @@
+python-dotenv
+sentence-transformers
+qdrant-client
+fastapi
+uvicorn
+requests
